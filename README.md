@@ -12,8 +12,10 @@ macOS で、選んだ複数のファイルの名前を文字列の置換でま�
 
 1. [Releases](https://github.com/mosidas/rename/releases) から `rename-<バージョン>.zip` をダウンロードして展開する。
 2. `rename.app` を `/Applications` へ移す。
-3. 配布物はアドホック署名だけで公証していないため、初回の起動は Gatekeeper に止められる。ターミナルで `xattr -dr com.apple.quarantine /Applications/rename.app` を実行し、隔離属性を外す。
+3. 配布物は公証していないため、初回の起動は Gatekeeper に止められる。ターミナルで `xattr -dr com.apple.quarantine /Applications/rename.app` を実行し、隔離属性を外す。
 4. `rename.app` を開く。
+
+新しい版が出ると、更新の画面が表示される。すぐに確かめるときは、メニューバーの「rename」のメニューから「アップデートを確認…」を選ぶ。
 
 ### ソースからビルドする
 
@@ -42,4 +44,4 @@ go test ./...
 
 ## ライセンス
 
-[MIT License](LICENSE)
+[MIT License](LICENSE)。macOS のアプリは [Sparkle](https://github.com/sparkle-project/Sparkle)(MIT License)を同梱する。著作権表示は rename.app/Contents/Resources/Sparkle-LICENSE にある。
